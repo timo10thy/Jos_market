@@ -1,0 +1,6 @@
+services:
+  hospital:
+    container_name: hospital_container
+    build: .
+    ports:
+      - "8001:8000"
